@@ -23,16 +23,18 @@ python cli.py --symbol BTCUSDT --side BUY --order-type LIMIT --quantity 0.001 --
 ## Project Structure
 
 trading_bot/
-  bot/
-    __init__.py
-    client.py
-    orders.py
-    validators.py
-    logging_config.py
-  cli.py
-  .env
-  requirements.txt
-  README.md
+├── bot/
+│   ├── __init__.py
+│   ├── client.py
+│   ├── orders.py
+│   ├── validators.py
+│   └── logging_config.py
+├── logs/
+│   └── trading_bot.log
+├── cli.py
+├── .env
+├── requirements.txt
+└── README.md
 
 ## Logs
 
